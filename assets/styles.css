@@ -366,3 +366,6 @@ a:hover { color: var(--green-900); }
 .photo-banner{margin:0}
 .photo-banner img{aspect-ratio:21/9;max-height:420px}
 @media(max-width:640px){.photo-banner img{aspect-ratio:16/10}}
+.mission{font-size:1.125rem;line-height:1.6;max-width:44rem}
+.steps-list{line-height:1.7;padding-left:1.25rem}
+.steps-list li{margin:.5rem 0}
