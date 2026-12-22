@@ -374,6 +374,6 @@ a:hover { color: var(--green-900); }
 body::before{
   content:"";position:fixed;inset:0;z-index:-1;
   background:url('las-vegas-skyline-bg.jpg') center/cover no-repeat;
-  opacity:.16;
+  opacity:.38;
 }
 .section-alt{background:rgba(250,247,240,.82)}
