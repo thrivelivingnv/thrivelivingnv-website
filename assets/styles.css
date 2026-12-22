@@ -356,3 +356,13 @@ a:hover { color: var(--green-900); }
   .hero-actions .btn { width: 100%; text-align: center; }
   body { font-size: 1rem; }
 }
+
+/* Photos */
+.photo-hero{margin:2.5rem 0 0}
+.photo-hero img,.photo-inline img,.photo-banner img{display:block;width:100%;height:auto;object-fit:cover}
+.photo-hero img{border-radius:1.25rem;aspect-ratio:16/9;box-shadow:0 18px 40px rgba(20,60,35,.22)}
+.photo-inline{margin:1.5rem 0}
+.photo-inline img{border-radius:1rem;aspect-ratio:16/10}
+.photo-banner{margin:0}
+.photo-banner img{aspect-ratio:21/9;max-height:420px}
+@media(max-width:640px){.photo-banner img{aspect-ratio:16/10}}
